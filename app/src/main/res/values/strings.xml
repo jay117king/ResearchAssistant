@@ -9,4 +9,10 @@
     <string name="share">Share</string>
     <string name="no_notes">No notes yet. Save something from your research!</string>
     <string name="note_hint">Write your research notes here…</string>
+    <string name="quick_actions">Quick actions</string>
+    <string name="history">History</string>
+    <string name="bookmarks">Bookmarks</string>
+    <string name="recent_research">Recent research</string>
+    <string name="no_recent">No recent searches yet. Try searching above!</string>
+    <string name="results">Results</string>
 </resources>

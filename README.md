@@ -2,51 +2,33 @@
 
 A clean, offline-first **Kotlin** Android app designed to be built and run entirely on your phone with **AIDE** (or AIDE-M / AndroidIDE).
 
-## Features
-- Privacy-friendly web search via **DuckDuckGo** (WebView)
-- Local research notes (SharedPreferences + JSON)
-- Search history
-- Share / delete notes
-- Material Design UI
+## Features (v1.1)
+- Modern Material Design home screen
+- Rounded search bar (DuckDuckGo)
+- Quick action cards: Notes, History, Bookmarks
+- Recent research section (tappable)
+- Local research notes
+- Search history stored on device
 - Minimal dependencies – works great on-device
 
-## Screenshots
-*(Add your own screenshots after building)*
+## Planned (add one at a time)
+- Dedicated History screen
+- Bookmarks
+- AI summaries
+- Offline notes improvements
+- Research session history
 
-## Project Structure
-```
-app/
-├── build.gradle
-└── src/main/
-    ├── AndroidManifest.xml
-    ├── java/com/example/researchassistant/
-    │   ├── MainActivity.kt
-    │   ├── NotesActivity.kt
-    │   └── NoteAdapter.kt
-    └── res/
-        ├── layout/
-        │   ├── activity_main.xml
-        │   ├── activity_notes.xml
-        │   └── item_note.xml
-        ├── values/
-        │   ├── strings.xml
-        │   ├── colors.xml
-        │   └── themes.xml
-```
-
-## How to Build with AIDE
-1. Clone or download this repo to your phone.
-2. Open in AIDE → Create / Open project.
-3. Sync Gradle.
-4. Run on your device.
-
-**Permissions required:** Internet
+## How to update in AIDE
+1. Pull / re-download the latest from this repo
+2. Open the project in AIDE
+3. Sync / Build
+4. Run on your phone
 
 ## Tech Stack
 - Kotlin
-- AndroidX (AppCompat, Material, RecyclerView, ConstraintLayout)
-- WebView for search
-- SharedPreferences for notes & history
+- AndroidX + Material Components
+- WebView (DuckDuckGo)
+- SharedPreferences
 
 ## License
 MIT – free to use and modify.
